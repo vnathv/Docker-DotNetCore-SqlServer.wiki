@@ -1,0 +1,1 @@
+This is an extremely simple .Net core API to show how to set up a docker container for .Net core and SQL server
